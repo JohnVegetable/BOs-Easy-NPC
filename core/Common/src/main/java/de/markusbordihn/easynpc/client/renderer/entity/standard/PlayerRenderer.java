@@ -43,7 +43,7 @@ public class PlayerRenderer<T extends PathfinderMob> extends LivingEntityRendere
     super(
         context,
         new PlayerModel<>(
-            context.bakeLayer(slim ? ModModelLayers.HUMANOID_SLIM : ModModelLayers.HUMANOID), slim),
+            context.bakeLayer(slim ? ModelLayers.PLAYER_SLIM : ModelLayers.PLAYER), slim),
         0.5F);
     this.addLayer(
         new HumanoidArmorLayer<>(
